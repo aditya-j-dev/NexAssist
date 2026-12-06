@@ -1,0 +1,48 @@
+dataset_id: NEX-REF-LIMITS
+version: 1.0.0
+status: approved
+effective_date: 2026-11-14
+review_by: 2027-05-15
+currency: INR
+records:
+  - record_id: LIMIT-UPI-DAILY-DEFAULT
+    product: UPI
+    value: 100000
+    unit: INR_per_day
+    scope: default NexBank customer limit; payment-network and risk controls may impose lower limits
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: LIMIT-NEFT-DAILY-DEFAULT
+    product: NEFT
+    value: 500000
+    unit: INR_per_day
+    scope: default app limit for verified retail customers; live limit controls apply
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: LIMIT-RTGS-MINIMUM
+    product: RTGS
+    value: 200000
+    unit: INR_per_transfer_minimum
+    scope: proposed product rule; regulatory alignment must be reviewed before publication
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: LIMIT-CARD-CONTACTLESS-DEFAULT
+    product: NexBank Debit Card
+    value: 5000
+    unit: INR_per_contactless_transaction
+    scope: default contactless limit; real-time card controls and network rules prevail
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: LIMIT-PL-AMOUNT
+    product: NexBank Personal Loan
+    value_min: 50000
+    value_max: 1000000
+    unit: INR_per_loan
+    scope: approved applicants only; not a commitment to lend
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null

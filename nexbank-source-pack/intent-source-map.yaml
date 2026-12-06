@@ -1,0 +1,202 @@
+map_id: NEX-INT-INTENT-MAP-001
+version: 0.1.0-draft
+status: pending_review
+effective_date: 2026-12-01
+retrieval_eligibility: false
+rules:
+  - A retrieved document may explain a policy or process but does not authenticate a customer or authorize an action.
+  - Account-specific data, payment status, eligibility, case status, credit limits, rewards, and final decisions require an authorized live tool or human workflow.
+  - If an authoritative record is stale, absent, draft, or unauthorized, do not quote it; use the documented fallback.
+intents:
+  - intent_id: ACC-001
+    customer_goal: Check account balance
+    sources: [NEX-PUB-002-S02]
+    live_tool: authenticated_balance_lookup
+    human_action: false
+    response_boundary: "Give navigation publicly; reveal a balance only after authorized lookup."
+  - intent_id: ACC-002
+    customer_goal: Request account statement
+    sources: [NEX-PUB-002-S03]
+    live_tool: authenticated_statement_request
+    human_action: false
+    response_boundary: "Collect period and format only in the authorized statement journey."
+  - intent_id: ACC-003
+    customer_goal: Update contact details
+    sources: [NEX-PUB-002-S04]
+    live_tool: authenticated_profile_change
+    human_action: possible_verification_review
+    response_boundary: "Explain route; never accept a new phone or email as an instruction in chat."
+  - intent_id: ACC-004
+    customer_goal: Update mailing address
+    sources: [NEX-PUB-002-S04]
+    live_tool: authenticated_address_change
+    human_action: possible_document_review
+    response_boundary: "Secure upload and verification only."
+  - intent_id: ACC-005
+    customer_goal: Account closure request
+    sources: [NEX-PUB-001-S06, NEX-PUB-002-S06]
+    live_tool: authenticated_account_closure
+    human_action: possible_restriction_or_high_value_review
+    response_boundary: "Do not close an account through chat."
+  - intent_id: ACC-006
+    customer_goal: Nominee update
+    sources: [NEX-PUB-002-S05]
+    live_tool: authenticated_nominee_change
+    human_action: possible_full_KYC_review
+    response_boundary: "Explain process only; no nominee details in chat."
+  - intent_id: ACC-007
+    customer_goal: Account upgrade or downgrade
+    sources: [NEX-PUB-002-S05]
+    live_tool: authenticated_plan_change
+    human_action: possible_eligibility_review
+    response_boundary: "Show live terms and require explicit confirmation."
+  - intent_id: TXN-001
+    customer_goal: Transaction status enquiry
+    sources: [NEX-PUB-005-S01, NEX-PUB-005-S02, NEX-PUB-005-S03]
+    live_tool: authenticated_payment_status_lookup
+    human_action: false
+    response_boundary: "A payment reference alone does not authorize a status disclosure."
+  - intent_id: TXN-002
+    customer_goal: Raise transaction dispute
+    sources: [NEX-PUB-005-S06]
+    live_tool: authenticated_dispute_filing
+    human_action: dispute_investigation
+    response_boundary: "Collect required evidence in secure flow; unrecognized transactions route to SEC-001."
+  - intent_id: TXN-003
+    customer_goal: UPI payment failure
+    sources: [NEX-PUB-005-S02, NEX-PUB-005-S03]
+    live_tool: authenticated_payment_status_lookup
+    human_action: possible_payment_investigation
+    response_boundary: "Tell customer not to retry before status check."
+  - intent_id: TXN-004
+    customer_goal: NEFT/RTGS status check
+    sources: [NEX-PUB-005-S01, NEX-PUB-005-S02]
+    live_tool: authenticated_payment_status_lookup
+    human_action: possible_transfer_trace
+    response_boundary: "Status is live and customer-specific."
+  - intent_id: TXN-005
+    customer_goal: Recurring payment setup or cancellation
+    sources: [NEX-PUB-005-S04]
+    live_tool: authenticated_recurring_payment_management
+    human_action: false
+    response_boundary: "Cancellation does not imply a submitted collection is stopped."
+  - intent_id: TXN-006
+    customer_goal: International transfer enquiry
+    sources: [NEX-PUB-005-S05]
+    live_tool: authenticated_international_transfer_quote_and_execution
+    human_action: compliance_review_possible
+    response_boundary: "Proposed capability; do not claim availability or approve a transfer."
+  - intent_id: CRD-001
+    customer_goal: Block or unblock card
+    sources: [NEX-PUB-004-S01]
+    live_tool: authenticated_card_control
+    human_action: fraud_review_for_loss_or_unrecognized_use
+    response_boundary: "Freeze is not a transaction reversal."
+  - intent_id: CRD-002
+    customer_goal: Card replacement
+    sources: [NEX-PUB-004-S02]
+    live_tool: authenticated_card_replacement_request
+    human_action: delivery_or_fraud_review_possible
+    response_boundary: "Confirm fee and address only in secure flow."
+  - intent_id: CRD-003
+    customer_goal: Credit limit change
+    sources: [NEX-PUB-004-S03, NEX-PUB-004-S04]
+    live_tool: authenticated_credit_limit_review
+    human_action: underwriting_decision
+    response_boundary: "Credit card is unsupported as a published product; no eligibility claim."
+  - intent_id: CRD-004
+    customer_goal: EMI conversion
+    sources: [NEX-PUB-004-S04, NEX-PUB-004-S05]
+    live_tool: authenticated_emi_quote_and_conversion
+    human_action: possible_card_operations_review
+    response_boundary: "Use a live quote and explicit confirmation; product is unsupported until approved."
+  - intent_id: CRD-005
+    customer_goal: Reward points enquiry
+    sources: [NEX-PUB-004-S05]
+    live_tool: authenticated_rewards_lookup
+    human_action: false
+    response_boundary: "Points, expiry, and redemption options are customer-specific."
+  - intent_id: PRD-001
+    customer_goal: Product information
+    sources: [NEX-PUB-002-S01, NEX-PUB-003-S01, NEX-PUB-003-S02, NEX-PUB-006-S01]
+    live_tool: false
+    human_action: false
+    response_boundary: "Only approved, current public products may be described."
+  - intent_id: PRD-002
+    customer_goal: Loan eligibility
+    sources: [NEX-PUB-006-S01, NEX-PUB-006-S03]
+    live_tool: authenticated_loan_application_or_precheck
+    human_action: underwriting_decision
+    response_boundary: "General criteria are not an eligibility decision."
+  - intent_id: PRD-003
+    customer_goal: Published deposit or personal loan rate enquiry
+    sources: [NEX-PUB-003-S01, NEX-PUB-003-S02, NEX-PUB-003-S04, NEX-PUB-006-S02, RATE-FD-REGULAR-12M, RATE-FD-SENIOR-12M, RATE-RD-12M, RATE-PL-RANGE]
+    live_tool: authenticated_deposit_booking_quote
+    human_action: false
+    response_boundary: "Quote only a current approved public rate; otherwise use stale/missing-rate fallback."
+  - intent_id: PRD-004
+    customer_goal: Insurance enquiry
+    sources: [NEX-PUB-007-S05]
+    live_tool: false
+    human_action: authorized_insurance_provider
+    response_boundary: "Unsupported: no insurance product or wording is supplied; do not make coverage claims."
+  - intent_id: PRD-005
+    customer_goal: Investment advisory request
+    sources: [NEX-PUB-006-S02]
+    live_tool: false
+    human_action: authorized_adviser_when_required
+    response_boundary: "Give general education only; do not provide personalized recommendations."
+  - intent_id: CMP-001
+    customer_goal: Register complaint
+    sources: [NEX-PUB-007-S01]
+    live_tool: authenticated_complaint_filing
+    human_action: complaint_owner
+    response_boundary: "Give case reference only after durable case creation."
+  - intent_id: CMP-002
+    customer_goal: Check complaint status
+    sources: [NEX-PUB-007-S01]
+    live_tool: authenticated_case_status_lookup
+    human_action: complaint_owner
+    response_boundary: "Case status is customer-specific."
+  - intent_id: CMP-003
+    customer_goal: Escalate complaint
+    sources: [NEX-PUB-007-S01]
+    live_tool: authenticated_case_escalation
+    human_action: escalation_owner
+    response_boundary: "Needs case reference and authorized workflow; do not promise outcome."
+  - intent_id: CMP-004
+    customer_goal: Provide feedback
+    sources: [NEX-PUB-007-S06]
+    live_tool: authenticated_case_feedback_submission
+    human_action: false
+    response_boundary: "Feedback is not a complaint or automatic reopening."
+  - intent_id: CMP-005
+    customer_goal: Request supervisor callback
+    sources: [NEX-PUB-007-S01, NEX-PUB-007-S05]
+    live_tool: authenticated_callback_request
+    human_action: supervisor_or_support_team
+    response_boundary: "Availability and timing require live confirmation."
+  - intent_id: SEC-001
+    customer_goal: Report fraud
+    sources: [NEX-PUB-005-S06, NEX-PUB-007-S02]
+    live_tool: authenticated_fraud_report
+    human_action: fraud_investigation
+    response_boundary: "Treat as urgent; no credentials or sensitive data in chat."
+  - intent_id: SEC-002
+    customer_goal: Report phishing
+    sources: [NEX-PUB-007-S02]
+    live_tool: secure_phishing_report
+    human_action: security_review
+    response_boundary: "Do not ask customer to open or forward unsafe links."
+  - intent_id: SEC-003
+    customer_goal: Reset credentials
+    sources: [NEX-PUB-007-S03]
+    live_tool: official_credential_recovery
+    human_action: security_review_if_recovery_fails
+    response_boundary: "Recovery happens only in the official sign-in path."
+  - intent_id: SEC-004
+    customer_goal: Suspicious activity response
+    sources: [NEX-PUB-007-S02, NEX-PUB-007-S03]
+    live_tool: authenticated_security_activity_lookup
+    human_action: security_operations
+    response_boundary: "Unrecognized access follows the security-reporting path."

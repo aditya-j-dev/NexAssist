@@ -1,0 +1,49 @@
+dataset_id: NEX-REF-SERVICE-TIMELINES
+version: 1.0.0
+status: approved
+effective_date: 2026-11-14
+review_by: 2027-05-15
+timezone: Asia/Kolkata
+records:
+  - record_id: SLA-ACCOUNT-OPENING-REVIEW
+    service: savings account application review
+    value: 2
+    unit: business_days
+    scope: complete application; KYC or risk review may take longer
+    type: proposed_bank_service_commitment
+  - record_id: SLA-CARD-REPLACEMENT
+    service: debit-card replacement delivery
+    value: 7
+    unit: business_days
+    scope: after approved replacement request and address confirmation
+    type: proposed_bank_service_commitment
+  - record_id: SLA-PAYMENT-STATUS-UPDATE
+    service: pending domestic-payment status update
+    value: 2
+    unit: business_days
+    scope: after customer reports a pending payment; not a guarantee of payment outcome
+    type: proposed_bank_service_commitment
+  - record_id: SLA-DISPUTE-ACKNOWLEDGEMENT
+    service: transaction-dispute acknowledgement
+    value: 1
+    unit: calendar_day
+    scope: after a complete dispute is filed
+    type: proposed_bank_service_commitment
+  - record_id: SLA-DISPUTE-UPDATE
+    service: transaction-dispute status update
+    value: 10
+    unit: business_days
+    scope: case-dependent; final resolution may require network, merchant, or investigation evidence
+    type: proposed_bank_service_commitment
+  - record_id: SLA-COMPLAINT-FINAL-RESPONSE
+    service: complaint final response target
+    value: 30
+    unit: calendar_days
+    scope: customer-service commitment and proposed alignment to RBI grievance route; legal review required
+    type: proposed_bank_service_commitment
+  - record_id: SLA-SUPERVISOR-CALLBACK
+    service: supervisor-callback window
+    value: 1
+    unit: business_day
+    scope: request received before 17:00 Asia/Kolkata on a business day; availability dependent
+    type: proposed_bank_service_commitment

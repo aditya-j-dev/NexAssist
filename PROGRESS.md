@@ -1,5 +1,67 @@
 # Progress
 
 - Phase 0 complete. Scope, milestone grouping, and stack approved.
-- Phase 1 scaffold authored. See README for setup and verification.
-- Next: D1–3-T1, annotate requirements across Parts A–F (Part D, p. 57).
+- Phase 1 complete. The FastAPI smoke test and Vite build passed.
+- D1-3-T1 complete. Annotated the key requirements across Parts A–F (Part D, p. 57).
+- D1-3-T2 complete. Mapped the seven deliverable groups and their dependencies (Part D, pp. 57–61).
+- D1-3-T3 complete. Drafted the system architecture and diagrams with 13 components (Part D, p. 57).
+- D1-3-T4 complete. Specified the dialogue state schema, guarded transitions, and multi-turn policy (Part D, p. 57).
+- D1-3-T5 complete. Defined input and output contracts for all 13 components (Part D, p. 57).
+- D1-3-T6 complete. Documented failure modes and fallbacks for all 13 components (Part D, p. 57).
+- D1-3-T7 complete. Allocated turn and retrieval latency budgets (Part D, p. 57).
+- D1-3-T8 complete. Drafted the 1×, 10×, and 100× scalability specification (Part D, p. 57).
+- D4-6-T1 complete. Mapped 32 named intents into a three-level hierarchy (Part D, pp. 57–58).
+- D4-6-T2 complete. Specified extraction and validation for all 32 intents.
+- D4-6-T3 complete. Specified required and optional slots, defaults, and confirmations for all 32 intents.
+- D4-6-T4 complete. Documented decision rules and clarification sequences for all six overlapping intent pairs.
+- D4-6-T5 complete. Specified out-of-scope detection, clarification, redirection, and policy precedence.
+- D4-6-T6 complete. Authored ten synthetic sample utterances for each of the 32 named intents.
+- D4-6-T7 complete. Specified goal detection, prioritisation, and continuation for multi-intent turns.
+- D4-6-T8 complete. Specified confidence gates, fallbacks, and escalation tracking.
+- D7-8-T1 complete. Designed the knowledge base schema and entity-relationship model.
+- D7-8-T2 complete. Authored 50 draft fixtures across six knowledge categories.
+- D7-8-T3 complete. Specified hybrid retrieval, eligibility filtering, and initial fusion weights.
+- D7-8-T4 complete. Specified cross-encoder scoring, deadline handling, and fallback behavior.
+- D7-8-T5 complete. Defined contextual query preparation and clarification behavior.
+- D7-8-T6 complete. Defined calibrated evidence scoring, the default threshold, and fallbacks.
+- D7-8-T7 complete. Defined approval, publication, rollback, and withdrawal.
+- D7-8-T8 complete. Defined RBI circular sourcing, review, publication, and withdrawal.
+- D7-8-T9 complete. Defined the knowledge base access matrix and retrieval enforcement rules.
+- D9-10-T1 complete. Specified financial advice boundaries and examples for six categories.
+- D9-10-T2 complete. Mapped eight account security rules to controls and acceptance checks.
+- D9-10-T3 complete. Mapped the 11 regulatory guardrail requirements in §A4.3.
+- D9-10-T4 complete. Mapped all six adversarial categories to defensive controls.
+- D9-10-T5 complete. Defined 54 adversarial and three additional guardrail acceptance scenarios.
+- D9-10-T6 complete. Mapped guardrail enforcement strategies and boundaries.
+- D9-10-T7 complete. Documented false-positive risks, mitigations, and rate assumptions.
+- D9-10-T8 complete. Specified guardrail monitoring panels, metrics, and acceptance checks.
+- D9-10-T9 complete. Documented guardrail incident response and recovery.
+- D11-T1 complete. Integrated the supervisor correction specification.
+- D11-T2 complete. Specified customer satisfaction collection, attribution, and bias adjustment.
+- D11-T3 complete. Specified resolution verification and repeat-contact tracking.
+- D11-T4 complete. Specified learning data collection, preprocessing, features, versioning, privacy, and quality gates.
+- D11-T5 complete. Defined model update cadence, candidate scope, and retraining criteria.
+- D11-T6 complete. Defined safety regression gates, staged release, and automatic rollback.
+- D11-T7 complete. Specified experiment assignment, metric hierarchy, and statistical decision rules.
+- D11-T8 complete. Defined experiment ownership and approval workflow.
+- D11-T9 complete. Specified the immutable safety layer and its release boundaries.
+- D12-13-T1 complete. Catalogued all 15 escalation triggers and their priorities, target queues, and SLAs.
+- D12-13-T2 complete. Defined team selection and competing-trigger handling.
+- D12-13-T3 complete. Specified the handoff protocol and eight context elements.
+- D12-13-T4 complete. Defined overflow, after-hours routing, and priority rebalancing.
+- D12-13-T5 complete. Defined escalation metrics and de-escalation rules.
+- D12-13-T6 complete. Defined leading, lagging, and operational metrics.
+- D12-13-T7 complete. Specified the six-stage improvement cycle.
+- D12-13-T8 complete. Designed three dashboard wireframes and mapped their metric sources.
+- D12-13-T9 complete. Defined all six prompt layers and their change controls.
+- D12-13-T10 complete. Created 16 annotated prompt templates.
+- D14-15-T1 complete. Drafted 22 synthetic conversation flows.
+- D14-15-T2 complete. Annotated all 22 flows using the brief's intent IDs and documented three conflicting taxonomy entries.
+- D14-15-T3 complete. Applied and mapped the five mandatory conversation patterns.
+- D14-15-T4 complete. Reviewed 22 dialogues against eight critical anti-patterns.
+- D14-15-T5 complete. Specified interaction and turn logs and compliance controls.
+- D14-15-T6 complete. Documented technical, business, and ethical risks.
+- D14-15-T7 complete. Reconciled transaction intent IDs and checked documentation links.
+- D14-15-T8 complete. Verified dated task coverage and recorded all seven milestone summaries.
+- D14-15-T9 reviewed. Verified visible submission requirements and recorded gaps. The official ten-condition check remains blocked pending the checklist.
+- Next: D14-15-T10, prepare repository transfer to `@ZethetaIntern`.

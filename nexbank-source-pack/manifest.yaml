@@ -1,0 +1,125 @@
+pack_id: NEX-SOURCE-PACK-2026-11
+version: 0.1.0-draft
+prepared_at: 2026-11-14
+timezone: Asia/Kolkata
+default_approval_status: pending_review
+sources:
+  - path: public/NEX-PUB-008-deposit-basics.md
+    document_id: NEX-PUB-008
+    audience: public
+    applicable_products: [fixed_deposit, recurring_deposit]
+    approval_status: approved
+    retrieval_eligibility: true
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-001-customer-agreement.md
+    document_id: NEX-PUB-001
+    audience: public
+    applicable_products: [savings_account, deposits, debit_card, digital_banking, payments, personal_loan]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-002-accounts-and-servicing.md
+    document_id: NEX-PUB-002
+    audience: public
+    applicable_products: [everyday_savings_account, digital_banking]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-003-deposits.md
+    document_id: NEX-PUB-003
+    audience: public
+    applicable_products: [fixed_deposit, recurring_deposit]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-004-cards.md
+    document_id: NEX-PUB-004
+    audience: public
+    applicable_products: [debit_card, proposed_credit_card]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-005-payments-and-disputes.md
+    document_id: NEX-PUB-005
+    audience: public
+    applicable_products: [UPI, NEFT, RTGS, international_transfer, recurring_payments, debit_card]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-006-personal-loans.md
+    document_id: NEX-PUB-006
+    audience: public
+    applicable_products: [proposed_personal_loan]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: public/NEX-PUB-007-service-privacy-and-support.md
+    document_id: NEX-PUB-007
+    audience: public
+    applicable_products: [all_retail_products, NexAssist]
+    approval_status: approved
+    retrieval_eligibility: true
+    access_grants_after_approval: [anonymous, OTP-verified, biometric-verified, full-KYC]
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: reference-data/rates.yaml
+    dataset_id: NEX-REF-RATES
+    audience: internal_source_data
+    approval_status: approved
+    retrieval_eligibility: false
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: reference-data/fees.yaml
+    dataset_id: NEX-REF-FEES
+    audience: internal_source_data
+    approval_status: approved
+    retrieval_eligibility: false
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: reference-data/limits.yaml
+    dataset_id: NEX-REF-LIMITS
+    audience: internal_source_data
+    approval_status: approved
+    retrieval_eligibility: false
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: reference-data/service-timelines.yaml
+    dataset_id: NEX-REF-SERVICE-TIMELINES
+    audience: internal_source_data
+    approval_status: approved
+    retrieval_eligibility: false
+    effective_date: 2026-11-14
+    review_by: 2027-05-15
+  - path: gap-audit.md
+    document_id: NEX-INT-AUDIT-001
+    audience: internal_review
+    approval_status: internal_only
+    retrieval_eligibility: false
+  - path: coverage.md
+    document_id: NEX-INT-COVERAGE-001
+    audience: internal_review
+    approval_status: internal_only
+    retrieval_eligibility: false
+  - path: review-decisions.md
+    document_id: NEX-INT-DECISIONS-001
+    audience: internal_review
+    approval_status: internal_only
+    retrieval_eligibility: false
+  - path: intent-source-map.yaml
+    document_id: NEX-INT-INTENT-MAP-001
+    audience: internal_integration
+    approval_status: pending_review
+    retrieval_eligibility: false

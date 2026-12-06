@@ -1,0 +1,17 @@
+recipe: default.v1
+language: en
+pipeline:
+- name: WhitespaceTokenizer
+- name: CountVectorsFeaturizer
+- name: CountVectorsFeaturizer
+  analyzer: char_wb
+  min_ngram: 3
+  max_ngram: 5
+- name: DIETClassifier
+  epochs: 100
+  random_seed: 42
+  entity_recognition: false
+- name: FallbackClassifier
+  threshold: 0.70
+  ambiguity_threshold: 0.10
+assistant_id: 20261113-074933-sunny-inlay

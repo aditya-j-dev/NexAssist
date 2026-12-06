@@ -1,0 +1,137 @@
+.chat-shell {
+  --ink: #132a26;
+  --green: #14584b;
+  --line: #d6e1dc;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  height: 100dvh;
+  max-width: 920px;
+  margin: auto;
+  padding: clamp(12px, 3vw, 32px);
+  color: var(--ink);
+  font:
+    16px/1.5 "DM Sans",
+    system-ui,
+    sans-serif;
+}
+
+body:has(.chat-shell) {
+  margin: 0;
+  background: #eef4f1;
+}
+
+.chat-header,
+.connection,
+.composer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-header {
+  justify-content: space-between;
+}
+.chat-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+.chat-header a {
+  color: var(--green);
+}
+.bank-name {
+  font-weight: 700;
+  color: var(--green);
+}
+.connection {
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.connection p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.transcript {
+  flex: 1;
+  overflow-y: auto;
+  padding: clamp(16px, 4vw, 32px);
+}
+.welcome h2 {
+  margin: 0 0 16px;
+}
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.turn {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.bubble {
+  max-width: min(85%, 580px);
+  width: fit-content;
+  padding: 12px 16px;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.bubble strong {
+  font-size: 0.8rem;
+}
+.bubble p {
+  margin: 4px 0 0;
+  white-space: pre-wrap;
+}
+.customer {
+  justify-self: end;
+  background: var(--green);
+  color: white;
+}
+.assistant {
+  background: #eef4f1;
+}
+.composer {
+  padding: 12px;
+  border-top: 1px solid var(--line);
+}
+.composer input {
+  min-width: 0;
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+}
+.chat-shell button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  color: var(--ink);
+  padding: 7px 12px;
+}
+.composer button {
+  background: var(--green);
+  color: white;
+}
+.chat-shell button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.chat-panel > [role="alert"] {
+  margin: 0;
+  padding: 8px 12px;
+  color: #9f2424;
+}

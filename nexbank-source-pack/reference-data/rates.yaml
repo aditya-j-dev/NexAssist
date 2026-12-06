@@ -1,0 +1,48 @@
+dataset_id: NEX-REF-RATES
+version: 1.0.0
+status: approved
+effective_date: 2026-11-14
+review_by: 2027-05-15
+currency: INR
+timezone: Asia/Kolkata
+records:
+  - record_id: RATE-FD-REGULAR-12M
+    product: NexBank Fixed Deposit
+    value: 6.75
+    unit: percent_per_annum
+    compounding: quarterly
+    scope: resident individual, regular payout at maturity, 365-day term
+    quote_type: published_rate
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: RATE-FD-SENIOR-12M
+    product: NexBank Fixed Deposit
+    value: 7.00
+    unit: percent_per_annum
+    compounding: quarterly
+    scope: resident individual aged 60 or older at booking, 365-day term
+    quote_type: published_rate
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: RATE-RD-12M
+    product: NexBank Recurring Deposit
+    value: 6.50
+    unit: percent_per_annum
+    compounding: quarterly
+    scope: resident individual, 12 monthly instalments
+    quote_type: published_rate
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: RATE-PL-RANGE
+    product: NexBank Personal Loan
+    value_min: 11.50
+    value_max: 18.50
+    unit: percent_per_annum_reducing_balance
+    scope: eligible resident individual applicants; exact rate depends on approved application
+    quote_type: published_range_not_customer_quote
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null

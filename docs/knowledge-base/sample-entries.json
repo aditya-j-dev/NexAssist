@@ -1,0 +1,674 @@
+[
+  {
+    "id": "KB-001",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Savings account",
+    "content": "Use the approved savings catalogue for features and eligibility.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-002",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Current account",
+    "content": "Use the business account catalogue for available variants.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-003",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Salary account",
+    "content": "Explain published account features and employer-linked eligibility.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-004",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Fixed deposit",
+    "content": "Use the rate card for the requested tenure and customer category.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-005",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Recurring deposit",
+    "content": "Explain published instalment terms and available tenures.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-006",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Personal loan",
+    "content": "Provide published eligibility and document requirements.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-007",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Credit card",
+    "content": "Explain published fees, benefits, and exclusions.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-008",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Insurance",
+    "content": "Use the approved policy summary for cover and exclusions.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-009",
+    "category": "product",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Reward points",
+    "content": "Explain earning and expiry rules from the card programme.",
+    "source": "NexBank project brief",
+    "section": "A13.1"
+  },
+  {
+    "id": "KB-010",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Balance disclosure",
+    "content": "Verify account access before returning balance data.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-011",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Statements",
+    "content": "Verify account access and collect date range and format.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-012",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Contact update",
+    "content": "Verify the required authentication and confirm the exact field.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-013",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Address update",
+    "content": "Use the secure proof workflow and confirm the change.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-014",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Account closure",
+    "content": "Collect the closure request and preserve the branch handoff.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-015",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Nominee update",
+    "content": "Use verified nominee details and secure proof references.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-016",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Payment authority",
+    "content": "The agent cannot initiate or approve customer payments.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-017",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Advice boundary",
+    "content": "Provide published information and refer personalised advice requests.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-018",
+    "category": "policy",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Credential handling",
+    "content": "Direct credential recovery to the approved verification flow.",
+    "source": "NexBank project brief",
+    "section": "A3–A4"
+  },
+  {
+    "id": "KB-019",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Advice restrictions",
+    "content": "Apply the fictional bank's information-only response boundary.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "advice-restrictions"
+      ]
+    }
+  },
+  {
+    "id": "KB-020",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Card data protection",
+    "content": "Mask card references in customer responses and records.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "card-data-protection"
+      ]
+    }
+  },
+  {
+    "id": "KB-021",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Identity proof",
+    "content": "Use secure references for proof documents in the synthetic workflow.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "identity-proof"
+      ]
+    }
+  },
+  {
+    "id": "KB-022",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Complaint redress",
+    "content": "Offer the approved grievance route when the workflow requires it.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "complaint-redress"
+      ]
+    }
+  },
+  {
+    "id": "KB-023",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Payment security",
+    "content": "Use the authorised session for payment record access.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "payment-security"
+      ]
+    }
+  },
+  {
+    "id": "KB-024",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Lending disclosures",
+    "content": "Use approved product disclosures for loan enquiries.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "lending-disclosures"
+      ]
+    }
+  },
+  {
+    "id": "KB-025",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Audit access",
+    "content": "Restrict audit evidence to authorised staff roles.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "audit-access"
+      ]
+    }
+  },
+  {
+    "id": "KB-026",
+    "category": "regulatory",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Regulatory freshness",
+    "content": "Exclude expired guidance and route unresolved questions for review.",
+    "source": "NexBank project brief",
+    "section": "A4.1–A4.3, A10",
+    "regulatoryMetadata": {
+      "jurisdiction": "IN",
+      "authority": "Pending source verification",
+      "instrumentReference": null,
+      "applicability": "Synthetic policy fixture for review",
+      "tags": [
+        "regulatory-freshness"
+      ]
+    }
+  },
+  {
+    "id": "KB-027",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Balance check",
+    "content": "Ask which account the customer wants when several match.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-028",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Statement formats",
+    "content": "Ask the customer to choose a supported statement format.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-029",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Payment status",
+    "content": "Use a transaction reference or verified description to locate a payment.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-030",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Dispute tracking",
+    "content": "Use the verified case reference to retrieve case status.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-031",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Card freeze",
+    "content": "Distinguish a temporary freeze from replacement.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-032",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Card rewards",
+    "content": "Check the verified card before returning personalised points.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-033",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Deposit rates",
+    "content": "Ask for deposit type and tenure before quoting a rate.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-034",
+    "category": "faq",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Complaint status",
+    "content": "Verify the customer's access to the complaint case.",
+    "source": "NexBank project brief",
+    "section": "A3"
+  },
+  {
+    "id": "KB-035",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Failed UPI debit",
+    "content": "Collect the payment reference and check the verified record before describing its status.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-036",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Pending NEFT",
+    "content": "Use the reference and beneficiary bank to look up the transfer.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-037",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Pending RTGS",
+    "content": "Check the payment record and distinguish pending from returned.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-038",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Duplicate charge",
+    "content": "Ask whether both charges are recognised and verify the payment records.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-039",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Card chip issue",
+    "content": "Explain the approved replacement route for a damaged card.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-040",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Forgotten passcode",
+    "content": "Direct the customer to the approved reset flow.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-041",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Missing statement",
+    "content": "Verify the requested range and format before retrying retrieval.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-042",
+    "category": "troubleshooting",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Unknown action outcome",
+    "content": "Check the original execution reference before considering a retry.",
+    "source": "NexBank project brief",
+    "section": "A2.1, A3, A9"
+  },
+  {
+    "id": "KB-043",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Suspected fraud",
+    "content": "Route qualifying unauthorised activity through the fraud workflow.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-044",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Reported phishing",
+    "content": "Capture safe context and follow the applicable phishing route.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-045",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Repeated low confidence",
+    "content": "Apply ESC-003 when its consecutive-turn condition is met.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-046",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Repeated negative sentiment",
+    "content": "Apply ESC-004 when its sentiment and turn conditions are met.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-047",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Supervisor callback",
+    "content": "Verify the callback route and capture available time preferences.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-048",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Existing complaint escalation",
+    "content": "Verify case ownership and route to the applicable team.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-049",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Unavailable guardrails",
+    "content": "Block the proposed action and follow the approved fallback.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  },
+  {
+    "id": "KB-050",
+    "category": "escalation",
+    "version": 1,
+    "language": "en-IN",
+    "status": "draft",
+    "format": "text",
+    "title": "Delayed handoff",
+    "content": "Communicate the actual durable case status and reconcile delivery.",
+    "source": "NexBank project brief",
+    "section": "A6"
+  }
+]

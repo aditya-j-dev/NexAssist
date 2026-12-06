@@ -1,0 +1,51 @@
+dataset_id: NEX-REF-FEES
+version: 1.0.0
+status: approved
+effective_date: 2026-11-14
+review_by: 2027-05-15
+currency: INR
+records:
+  - record_id: FEE-ACC-BASE-MONTHLY
+    product: NexBank Everyday Savings Account
+    value: 0
+    unit: INR_per_month
+    scope: account maintenance
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: FEE-CARD-REPLACEMENT
+    product: NexBank Debit Card
+    value: 199
+    unit: INR_per_replacement
+    scope: customer-requested replacement; waived for reported lost or stolen card
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: FEE-PL-PROCESSING
+    product: NexBank Personal Loan
+    value: 1.50
+    unit: percent_of_sanctioned_amount
+    maximum_value: 5000
+    maximum_unit: INR
+    scope: charged only if loan is sanctioned and accepted
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: FEE-PL-PREPAYMENT
+    status: pending_review
+    product: NexBank Personal Loan
+    value: 3.00
+    unit: percent_of_principal_prepaid
+    scope: proposed prepayment charge after 12 paid EMIs; waiver and legal applicability require review
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null
+  - record_id: FEE-FX-TRANSFER
+    status: pending_review
+    product: NexBank International Transfer
+    value: 500
+    unit: INR_per_transfer
+    scope: bank service fee excluding correspondent-bank charges and taxes, if applicable
+    effective_date: 2026-11-14
+    expires_on: 2027-05-15
+    replaces: null

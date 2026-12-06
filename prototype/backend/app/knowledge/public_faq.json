@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FAQ-001",
+    "status": "approved",
+    "audience": "public",
+    "topics": ["fixed deposit", "fd"],
+    "answer": "A fixed deposit holds a lump sum for a chosen term."
+  },
+  {
+    "id": "FAQ-002",
+    "status": "approved",
+    "audience": "public",
+    "topics": ["recurring deposit", "rd"],
+    "answer": "A recurring deposit lets you save by making regular instalments over a chosen term."
+  }
+]
